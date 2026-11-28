@@ -1,0 +1,25 @@
+# ═══════════════════════════════════════════════════════════════
+#  SANKETH-AI: Speech Transcription & Voice Automation Pipeline
+# ═══════════════════════════════════════════════════════════════
+
+# ── Noise Suppression ──────────────────────────────────────────
+pyrnnoise>=0.4.6
+
+# ── Voice Activity Detection (VAD) ─────────────────────────────
+silero-vad>=6.2.0
+torch>=2.0.0
+
+# ── Speech-to-Text Recognition (ASR) ───────────────────────────
+faster-whisper>=1.0.0
+
+# ── Audio Capture & Signal Processing ──────────────────────────
+sounddevice>=0.4.6
+soundfile>=0.12.1
+scipy>=1.10.0
+numpy>=1.24.0
+
+# ── Keypress Listener ──────────────────────────────────────────
+keyboard>=0.13.5
+
+# ── Phase 3 Stage 4: YouTube Automation Engine ─────────────────
+pytubefix>=11.0.0

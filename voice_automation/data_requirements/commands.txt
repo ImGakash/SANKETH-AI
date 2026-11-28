@@ -1,0 +1,206 @@
+# ==============================================================================
+# SANKETH-AI: CLASSIFIED PC AUTOMATION COMMANDS SPECIFICATION
+# Total Commands: 111 System Actions Classified by Application & Functional Domain
+# ==============================================================================
+
+
+# ==============================================================================
+# [CATEGORY: DISPLAY & SCREEN BRIGHTNESS]
+# ==============================================================================
+1. Increase screen brightness
+2. Decrease screen brightness
+3. Set screen brightness to maximum
+4. Set screen brightness to minimum
+5. Turn on Night light
+6. Turn off Night light
+
+
+# ==============================================================================
+# [CATEGORY: SYSTEM AUDIO & SOUND SETTINGS]
+# ==============================================================================
+7. Increase system volume
+8. Decrease system volume
+9. Mute system audio
+10. Unmute system audio
+11. Set system volume to 50 percent
+12. Set system volume to maximum
+13. Open sound and volume mixer settings
+14. Switch audio output playback device
+
+
+# ==============================================================================
+# [CATEGORY: BATTERY & POWER MANAGEMENT]
+# ==============================================================================
+15. Show battery percentage
+16. Show battery estimated lasting duration
+17. Turn on battery saver mode
+18. Turn off battery saver mode
+19. Open power and sleep settings
+
+
+# ==============================================================================
+# [CATEGORY: NETWORK, WI-FI & BLUETOOTH CONNECTIVITY]
+# ==============================================================================
+20. Show network connection status
+21. Turn on Wi-Fi
+22. Turn off Wi-Fi
+23. Show available Wi-Fi networks
+24. Turn on Bluetooth
+25. Turn off Bluetooth
+26. Show paired Bluetooth devices
+27. Turn on Airplane mode
+28. Turn off Airplane mode
+
+
+# ==============================================================================
+# [CATEGORY: SCREENSHOT & SCREEN RECORDING TOOLS]
+# ==============================================================================
+29. Take full-screen screenshot
+30. Take snapshot of required part of screen
+31. Take screenshot of current active window
+32. Open Snipping Tool for manual screenshot capture
+33. Trigger keyboard shortcut command to take screenshot
+34. Open screen recording tool
+
+
+# ==============================================================================
+# [CATEGORY: WINDOW MANAGEMENT & MULTITASKING SHORTCUTS]
+# ==============================================================================
+35. Minimize all windows
+36. Restore all minimized windows
+37. Maximize current active window
+38. Minimize current active window
+39. Close current active window
+40. Snap current window to left half of screen
+41. Snap current window to right half of screen
+42. Switch between open applications
+43. Open Task View virtual desktops
+44. Create a new virtual desktop
+45. Close current virtual desktop
+
+
+# ==============================================================================
+# [CATEGORY: CLIPBOARD & ON-SCREEN INPUT PANELS]
+# ==============================================================================
+46. Open clipboard history
+47. Clear clipboard history
+48. Open emoji and symbol picker panel
+49. Open on-screen touch keyboard
+
+
+# ==============================================================================
+# [CATEGORY: FILE EXPLORER & SYSTEM STORAGE FOLDERS]
+# ==============================================================================
+50. Open File Explorer
+51. Open Downloads folder
+52. Open Documents folder
+53. Open Pictures folder
+54. Open Desktop folder in File Explorer
+55. Search for files in File Explorer
+
+
+# ==============================================================================
+# [CATEGORY: WINDOWS SYSTEM UTILITIES & ACCESSORIES]
+# ==============================================================================
+56. Open Notepad
+57. Open Calculator
+58. Open Paint
+59. Open Command Prompt
+60. Open PowerShell
+61. Open Command Prompt as Administrator
+62. Open Task Manager
+63. Open Windows Settings
+64. Open Control Panel
+65. Open Device Manager
+
+
+# ==============================================================================
+# [CATEGORY: SYSTEM DIAGNOSTICS, HARDWARE INFO & SECURITY]
+# ==============================================================================
+66. Show current date and time
+67. Show system specifications and device info
+68. Show available disk storage space
+69. Show running background processes and CPU usage
+70. Open Windows Update and check for updates
+71. Check Windows security and virus protection status
+
+
+# ==============================================================================
+# [CATEGORY: POWER SESSIONS, LOCK & COMPUTER SHUTDOWN]
+# ==============================================================================
+72. Lock desktop screen
+73. Switch system to sleep mode
+74. Put computer into hibernation mode
+75. Restart the computer
+76. Shut down the computer
+77. Cancel scheduled computer shutdown or restart
+78. Sign out of current user account
+
+
+# ==============================================================================
+# [CATEGORY: DISK MAINTENANCE & RECYCLE BIN]
+# ==============================================================================
+79. Empty the recycle bin
+80. Open recycle bin
+81. Open Disk Cleanup utility
+
+
+# ==============================================================================
+# [CATEGORY: WEB BROWSERS]
+# ==============================================================================
+84. Open Google Chrome
+85. Open Brave browser
+86. Open Microsoft Edge
+
+
+# ==============================================================================
+# [CATEGORY: COMMUNICATION & MESSAGING APPLICATIONS]
+# ==============================================================================
+82. Open WhatsApp
+87. Open Microsoft Outlook
+97. Open Discord
+108. Open Zoom
+
+
+# ==============================================================================
+# [CATEGORY: DEVELOPER TOOLS, TERMINALS & EDITORS]
+# ==============================================================================
+83. Open Ubuntu terminal
+95. Open Visual Studio Code
+109. Open IntelliJ IDEA
+110. Open pgAdmin 4
+
+
+# ==============================================================================
+# [CATEGORY: MEDIA PLAYERS & AUDIO STREAMING]
+# ==============================================================================
+96. Open Spotify
+107. Open VLC media player
+
+
+# ==============================================================================
+# [CATEGORY: CLOUD WEB SERVICES & PLATFORMS]
+# ==============================================================================
+88. Open YouTube in browser
+89. Open Gmail in browser
+90. Open Google Gemini in browser
+91. Open ChatGPT in browser
+92. Open GitHub in browser
+93. Open Google Search in browser
+94. Open LinkedIn in browser
+98. Open Google Maps in browser
+99. Open X Twitter in browser
+100. Open Reddit in browser
+101. Open Netflix in browser
+
+
+# ==============================================================================
+# [CATEGORY: OFFICE & PRODUCTIVITY SUITES]
+# ==============================================================================
+102. Open WPS Office
+103. Open WPS Docs Writer
+104. Open WPS Sheets
+105. Open WPS Slides
+106. Open WPS PDF
+111. Open LibreOffice
+
